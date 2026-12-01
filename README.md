@@ -34,7 +34,7 @@ Bad plots
 
 ## Figure 3:
 ![Fig. 3](https://www.pnas.org/cms/10.1073/pnas.1812905116/asset/60112eb4-719c-4f0b-a17f-918f9f792d0f/assets/graphic/pnas.1812905116fig01.jpeg)
->**Source:**https://www.pnas.org/cms/10.1073/pnas.1812905116/asset/60112eb4-719c-4f0b-a17f-918f9f792d0f/assets/graphic/pnas.1812905116fig01.jpeg
+>**Source:**https://www.pnas.org/doi/10.1073/pnas.1812905116
 
 ## Task 2: Why it is bad
 Well I think no explanation is needed….
@@ -74,3 +74,4 @@ But due too harsh and strict grading:
 -	Remove the clip art, use neutral colors, and put totals in a plain subtitle line.
 
 
+I don't know why the images are not working but the are in the pictures folder..
