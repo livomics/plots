@@ -42,7 +42,7 @@ But due too harsh and strict grading:
 
 -	Information overload. Hundreds of data points with error bars, multiple curves, lines, region labels, dashed lines, arrows, two histograms, a colorbar and solar-system markers. There is no clear focal point. Overplotting
 -	Rainbow colormap which fail for color-blind readers.
--	Irregular axe irregular tick labels (0.8, 1, 1.1, 1.3, 1.5, 1.7…) - why. The rotated histograms use different scales
+-	irregular tick labels (0.8, 1, 1.1, 1.3, 1.5, 1.7… and then different scaling) - why. The rotated histograms use different scales
 -	Label collisions everything overlaps and rotated text is hard to read 
 -	Low contrast. Grey background with grey dashed lines and grey labels.
 
