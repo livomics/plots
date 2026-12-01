@@ -57,7 +57,7 @@ But due too harsh and strict grading:
 
 
 ## Figure 4:
-![Fig. 4](pictures/israel.png)
+![Fig. 4](pictures/fig4.png)
 >**Source:**https://www.reddit.com/r/assholedesign/comments/1crae5s/intentionally_misleading_graph/
 
 ## Task 2: Why it is bad
