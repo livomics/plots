@@ -34,7 +34,7 @@ Bad plots
 
 ## Figure 3:
 ![Fig. 3](https://www.pnas.org/cms/10.1073/pnas.1812905116/asset/60112eb4-719c-4f0b-a17f-918f9f792d0f/assets/graphic/pnas.1812905116fig01.jpeg)
->**Source:**https://www.pnas.org/doi/10.1073/pnas.1812905116
+>**Source:**https://www.pnas.org/cms/10.1073/pnas.1812905116/asset/60112eb4-719c-4f0b-a17f-918f9f792d0f/assets/graphic/pnas.1812905116fig01.jpeg
 
 ## Task 2: Why it is bad
 Well I think no explanation is needed….
