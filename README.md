@@ -7,12 +7,14 @@ Bad plots
 ##Figrue 1:
 ![Fig. 1](https://ecfr.eu/wp-content/uploads/three-illusions-Q5.png)
 >**Source:** https://ecfr.eu/publication/europes_pandemic_politics_how_the_virus_has_changed_the_publics_worldview/
+
 ##Task 2: Why it is bad
 -	Confusing color logic - Strongly agree is dark blue and agree is light blue, but strongly disagree is light red and disagree is dark red. Intensity is reversed on the negative side, so the “strong” opinion looks weaker.
 -	Unequal totals Rows sum to different totals because neutral and “don’t know” answers were excluded
 -	Uneven Bars -  the bars are drawn with ragged edges. The reader cannot tell whether bar length means anything.
 -	No units There is no “%” anywhere
 -	Red/blue shades are hard to separate for some color-blind viewers, and white text on light colors has poor contrast.
+
 ##Task 3: How to improve it
 -	Use a diverging stacked bar centered on zero: agree on the right, disagree on the left. Net agreement then becomes directly comparable.
 -	Use a consistent palette where darker always means stronger on both sides, for example a blue-to-orange diverging scheme that is color-blind safe.
@@ -22,6 +24,7 @@ Bad plots
 ##Figure 2:
 ![Fig.2](https://www.travelandtourworld.com/wp-content/uploads/2025/05/output-2048x1016.png)
 >**Source:**https://www.travelandtourworld.com/news/article/why-american-tourists-are-suddenly-abandoning-france-germany-spain-italy-and-other-european-nations/
+
 ##Task 2: Why it is bad
 -	Mixed units on one axis. US-to-Europe is in millions, while the Canadian series are in thousands. The yellow bars are essentially invisible, so one of the three series is unreadable.
 -	Poor color choice orange and red are similar, there are no data labels, and the legend sits over the plot area.
@@ -32,6 +35,7 @@ Bad plots
 ##Figure 3:
 ![Fig. 3](https://www.pnas.org/cms/10.1073/pnas.1812905116/asset/60112eb4-719c-4f0b-a17f-918f9f792d0f/assets/graphic/pnas.1812905116fig01.jpeg)
 >**Source:**https://www.pnas.org/doi/10.1073/pnas.1812905116
+
 ##Task 2: Why it is bad
 Well I think no explanation is needed….
 But due too harsh and strict grading:
@@ -41,6 +45,7 @@ But due too harsh and strict grading:
 -	Irregular axe irregular tick labels (0.8, 1, 1.1, 1.3, 1.5, 1.7…) - why. The rotated histograms use different scales
 -	Label collisions everything overlaps and rotated text is hard to read 
 -	Low contrast. Grey background with grey dashed lines and grey labels.
+
 ##Task 3: How to improve it – delete it
 -	Split into maybe 5  focused panels
 -	Use a color-blind-safe 
@@ -54,6 +59,7 @@ But due too harsh and strict grading:
 ##Figure 4:
 ![Fig. 4](pictures/israel.png)
 >**Source:**https://www.reddit.com/r/assholedesign/comments/1crae5s/intentionally_misleading_graph/
+
 ##Task 2: Why it is bad
 -	Inconsistent scales -The left and right sides do not share a scale. The 2,329 bar is about 1.5× longer than the 88 bar, though the real ratio is about 26×. Some small values are also drawn with minimum-width bars, so the visual impression does not match the numbers. Ect.
 -	wrong time frame - The subtitle says Jan 2008 to Sep 2023, but the footnote says data runs to 30 Oct 2023
